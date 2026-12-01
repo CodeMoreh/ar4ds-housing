@@ -102,6 +102,12 @@ The replication also has a registration of its own, [osf.io/v6wd8](https://osf.i
 
 The table summarises what a well-kept record allows a reader to establish without emailing anyone, namely a reproduction that SCORE planned and never carried out, a robustness study in which five analysts reached two different verdicts, although every statistic recorded in the robustness study comes from a gap in the same direction, and a replication with new data in the SCORE replicability study that found no difference, with its plan registered before its results. Each of these statements can be checked, because the materials are held in a public tree with dates on every file, and the [background page](../background.qmd#sec-score) places the same record in the story of the paper.
 
+In @fig-dossier the same record is drawn as a diagram, with one panel for each kind of material: the original materials collected by the Center for Open Science, with the package of the original authors added for the reproduction, the reproduction component that holds only its template, the five components of the robustness study, and the replication with its registration. Projects and components, which can still receive files until the OSF turns every project into a read-only record on 19 February 2027, are drawn differently from registrations, which are frozen from the moment of registration, and every box links to its OSF page when the diagram is [opened at full size](../assets/diagrams/score-housing-osf.svg).
+
+::: {.column-page}
+![The SCORE dossier on the Housing case study, as it is organised on the OSF.](../assets/diagrams/score-housing-osf.svg){#fig-dossier fig-alt="Diagram of the SCORE dossier on the OSF in four panels: the original materials with the package of the original authors, the reproduction component that holds only its template, the five reanalyses of the robustness study, and the replication with new data, its registration and its components."}
+:::
+
 Whereas an **archive** freezes materials, a **registration** ([section 9](#sec-prereg-templates)) freezes a plan, and it is this difference that allows the date of a plan to be compared with the date of a result. For the Housing case study, the two halves of that comparison are the registration of the replication and its final report.
 
 ## 7. The records of the robustness study {#sec-robustness}
